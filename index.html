@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketing Revision Dashboard</title>
+  <meta
+    name="description"
+    content="An elegant interactive revision page for marketing assessment centre and interview preparation."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="page-glow page-glow-left"></div>
+    <div class="page-glow page-glow-right"></div>
+
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Marketing Pathway Revision</p>
+        <h1>Calm structure for the ideas you want at hand under pressure.</h1>
+        <p class="hero-text">
+          A compact revision dashboard for assessment centre and interview prep:
+          clear thinking, practical marketing judgement, and calm delivery.
+        </p>
+      </div>
+
+      <div class="hero-panel">
+        <div class="stat-card">
+          <p class="stat-label">Revision progress</p>
+          <div class="stat-row">
+            <strong id="progress-count">0/7</strong>
+            <span id="progress-text">Not started</span>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <button class="primary-button" id="quick-mode-toggle" type="button">
+            Quick Review Mode
+          </button>
+          <button class="secondary-button" id="expand-toggle" type="button">
+            Expand All
+          </button>
+        </div>
+
+        <div class="tag-row" id="global-tags"></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section-intro">
+        <div>
+          <p class="section-kicker">Framework Dashboard</p>
+          <h2>Review the essentials, then zoom into the details only when you need them.</h2>
+        </div>
+        <p class="section-note">
+          Each card opens into concise guidance, key takeaways, and a simple example.
+        </p>
+      </section>
+
+      <section class="card-grid" id="card-grid" aria-live="polite"></section>
+    </main>
+
+    <aside class="floating-card" id="floating-card">
+      <p class="floating-label">Before You Go</p>
+      <h3>Four anchors for the day</h3>
+      <ul class="floating-list" id="floating-list"></ul>
+    </aside>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
